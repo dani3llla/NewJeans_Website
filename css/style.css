@@ -1,0 +1,26 @@
+@charset "UTF-8";
+
+@import url(reset.css);
+@import url(nav.css);
+@import url(principal.css);
+
+:root {
+
+    --cor-principal: black;
+    --cor-secundaria: #f0f0f0;
+    --cor-azul: #002075;
+
+    --fonte-principal: "Poppins", sans-serif;
+    --fonte-secundaria: "Story Script", sans-serif;
+
+}
+
+body {
+    background-color: var();
+    font-family: var(--fonte-principal);
+    padding: 0 3rem;
+}
+
+main {
+    
+}

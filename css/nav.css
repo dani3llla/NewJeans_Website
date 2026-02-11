@@ -1,0 +1,44 @@
+
+.header {
+}
+
+.navbar {
+    padding: 0.8rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.logo__newJeans {
+    width: 7rem;
+}
+
+
+.link__nav {
+    text-decoration: none;
+    font-size: 1.2rem;
+    margin-left: 0.7rem;
+    color: var(--cor-azul);
+}
+
+.botao__entrar {
+    background-color: var(--cor-azul);
+    font-family: var(--fonte-principal);
+    color: rgb(255, 255, 255);
+    margin-left: 1rem;
+    border: 1px solid var(--cor-azul) ;
+    padding: 0.5rem 1rem 0.5rem 1rem;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1);
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    border-radius: 5rem;
+    transition: 0.2s;
+}
+
+.botao__entrar:active {
+    transition: 0.2s;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.9rem;
+}
